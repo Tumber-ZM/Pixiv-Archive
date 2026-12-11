@@ -1,3 +1,7 @@
+# Pixiv Archive现已迁移至 [PixOwO](https://github.com/Tumber-ZM/PixOwO)
+
+## PixOwO包含Pixiv Archive的所有功能，并支持在线浏览，你现在可以把它作为第三方Pixiv客户端使用
+
 # Pixiv Archive
 
 本地 Pixiv 作品收藏管理与浏览工具。
